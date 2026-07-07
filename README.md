@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there 👋, I'm Abdul Khaliq
 
-<!--
-**abdul-khaliq-khalid/abdul-khaliq-khalid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Backend Developer at BugQore
 
-Here are some ideas to get you started:
+I'm a passionate Backend Developer with experience in building scalable, secure, and high-performance web applications. I enjoy solving complex problems, designing robust APIs, and optimizing backend systems for production environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 💼 Backend Developer at **BugQore**
+- 🌱 Continuously learning new backend technologies and cloud solutions
+- 🚀 Passionate about writing clean, maintainable, and efficient code
+- 🔍 Interested in System Design, Microservices, and Performance Optimization
+- 🤝 Open to collaborating on backend and open-source projects
+
+
+## 📚 What I Work On
+
+- RESTful API Development
+- Authentication & Authorization
+- Database Design & Optimization
+- Backend Architecture
+- API Integration
+- Performance Tuning
+- Bug Fixing & Debugging
+
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/abdul-khaliq-khalid
+---
+
+⭐ *Always learning. Always building.*
